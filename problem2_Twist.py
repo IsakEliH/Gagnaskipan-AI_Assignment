@@ -68,35 +68,3 @@ while True:
 
         print(my_list[0])
         break
-
-    # else:
-    #     for operator in split_line:
-    #         if operator == "+":
-    #             y = my_deque.pop()
-    #             x = my_deque.pop()
-    #             my_deque.append(x + y)
-    #         elif operator == "-":
-    #             y = my_deque.pop()
-    #             x = my_deque.pop()
-    #             my_deque.append(x - y)
-    #         elif operator == "*":
-    #             y = my_deque.pop()
-    #             x = my_deque.pop()
-    #             my_deque.append(x * y)
-    #         elif operator == "/":
-    #             y = my_deque.pop()
-    #             x = my_deque.pop()
-    #             my_deque.append(x / y)
-    #         else:
-    #             if operator in variable_dict:
-    #                 var = variable_dict[operator]
-    #                 my_deque.append(var)
-    #             else:
-    #                 try:
-    #                     my_deque.append(int(operator))
-    #                 except ValueError:
-    #                     print("There was an invalid operator")
-    #                     break
-
-    #     print(my_deque.pop())
-    #     break
